@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-11",
+  "base": "https://121.36.100.86",
+  "accounts": [
+    "demo1211_mxhs5poca",
+    "demo1211_mxhs5pocb"
+  ],
+  "results": [
+    {
+      "name": "公网HTTPS和数据库健康",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:28.105Z"
+    },
+    {
+      "name": "公网新账号零余额 demo1211_mxhs5poca",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:28.390Z"
+    },
+    {
+      "name": "公网新账号零余额 demo1211_mxhs5pocb",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:28.593Z"
+    },
+    {
+      "name": "公网充值400.25元及同键重试只入账一次",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:28.681Z"
+    },
+    {
+      "name": "公网管理员不能充值",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:28.825Z"
+    },
+    {
+      "name": "公网禁止模拟调时",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:28.854Z"
+    },
+    {
+      "name": "真实OBS上传确认及访客图片读取",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:30.697Z"
+    },
+    {
+      "name": "公网重复下单只托管100元",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:30.778Z"
+    },
+    {
+      "name": "公网一口价付款发货收货好评完成",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:30.933Z"
+    },
+    {
+      "name": "公网50元提现净到账49元且重放不重复扣款",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:31.023Z"
+    },
+    {
+      "name": "真实FunctionGraph拒绝105元",
+      "status": "PASS",
+      "detail": {
+        "committed": false,
+        "source": "FUNCTIONGRAPH",
+        "cloud": {
+          "accepted": false,
+          "code": "BID_TOO_LOW",
+          "version": 0,
+          "minimum_cents": 11000,
+          "extended": false,
+          "ends_at": "2026-12-10T16:39:31.024000+00:00"
+        },
+        "decisionId": "85c923a9-a946-4ed9-9d29-c8db48ad49b3"
+      },
+      "at": "2026-12-10T16:37:31.771Z"
+    },
+    {
+      "name": "真实FunctionGraph接受110元并延时且重放只冻结一次",
+      "status": "PASS",
+      "detail": {
+        "committed": true,
+        "bidId": "3700ae41-269b-4a9a-bbf2-95e0d7552e10",
+        "decisionId": "1d659f0c-c21c-4c26-b260-109c57d06c07",
+        "source": "FUNCTIONGRAPH",
+        "cloud": {
+          "accepted": true,
+          "code": "OK",
+          "version": 0,
+          "minimum_cents": 11000,
+          "extended": true,
+          "ends_at": "2026-12-10T16:42:31.891000+00:00"
+        }
+      },
+      "at": "2026-12-10T16:37:31.855Z"
+    },
+    {
+      "name": "公网110元冻结金额正确",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:31.883Z"
+    },
+    {
+      "name": "公网超价后前买家110元解冻",
+      "status": "PASS",
+      "detail": {
+        "committed": true,
+        "bidId": "47a928a5-3134-441b-9581-14d8ee2f2e28",
+        "decisionId": "8ff1e617-c364-4443-8461-6570c728e067",
+        "source": "FUNCTIONGRAPH",
+        "cloud": {
+          "accepted": true,
+          "code": "OK",
+          "version": 1,
+          "minimum_cents": 12000,
+          "extended": true,
+          "ends_at": "2026-12-10T16:42:32.000000+00:00"
+        }
+      },
+      "at": "2026-12-10T16:37:31.970Z"
+    },
+    {
+      "name": "公网卖家不能对自己商品出价",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:31.995Z"
+    },
+    {
+      "name": "公网阶段对账通过",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:37:32.029Z"
+    },
+    {
+      "name": "公网自然到期后唯一竞拍订单托管120元",
+      "status": "PASS",
+      "detail": {
+        "orderId": "c1878f78-0cc2-4c78-ae94-ae543c539afc",
+        "maintenance": {
+          "fixed_orders": {
+            "runId": "00901524-9def-486c-96d2-8bcaedbd942c",
+            "scanned": 0,
+            "processed": 0,
+            "skipped": 0,
+            "failed": 0,
+            "errors": [],
+            "hasMore": false
+          },
+          "auctions": {
+            "runId": "a63e324f-9412-4688-8fab-e486f1274207",
+            "scanned": 1,
+            "processed": 1,
+            "failed": 0,
+            "errors": [],
+            "hasMore": false
+          }
+        }
+      },
+      "at": "2026-12-10T16:42:34.220Z"
+    },
+    {
+      "name": "公网重复维护不新增资金流水",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:42:34.309Z"
+    },
+    {
+      "name": "公网竞拍订单发货收货完成",
+      "status": "PASS",
+      "detail": {},
+      "at": "2026-12-10T16:42:34.396Z"
+    },
+    {
+      "name": "公网最终账本对账通过",
+      "status": "PASS",
+      "detail": {
+        "ok": true,
+        "accountCount": 32,
+        "ledgerEntryCount": 37,
+        "totalBalanceCents": "1090050",
+        "totalOpeningCents": "1090050",
+        "issues": []
+      },
+      "at": "2026-12-10T16:42:34.421Z"
+    }
+  ],
+  "created": {
+    "productAssetId": "6f60efff-5877-4d4a-a40b-487ab24cbd3c",
+    "fixedProductId": "661c3b13-3fe9-4fa1-b340-270837321d07",
+    "fixedOrderId": "0b3994ea-c704-4cf0-8e45-effc4a9677d2",
+    "auctionProductId": "24c06d26-ec0f-4034-b55f-ba060780dc62",
+    "auctionId": "5993624c-4e20-4575-84d8-57669bf4b189",
+    "auctionOrderId": "c1878f78-0cc2-4c78-ae94-ae543c539afc"
+  },
+  "completed": true,
+  "reconciliationBefore": {
+    "ok": true,
+    "accountCount": 31,
+    "ledgerEntryCount": 35,
+    "totalBalanceCents": "1090050",
+    "totalOpeningCents": "1090050",
+    "issues": []
+  },
+  "finalReconciliation": {
+    "ok": true,
+    "accountCount": 32,
+    "ledgerEntryCount": 37,
+    "totalBalanceCents": "1090050",
+    "totalOpeningCents": "1090050",
+    "issues": []
+  }
+}

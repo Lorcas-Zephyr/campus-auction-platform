@@ -1,0 +1,14 @@
+[
+  {"id":"M01","title":"二手高数教材","description":"九成新，有少量笔记","expected_words":[]},
+  {"id":"M02","title":"代开发票","description":"当天办理","expected_words":["代开发票"]},
+  {"id":"M03","title":"二手复习资料","description":"附考试答案","expected_words":["考试答案"]},
+  {"id":"M04","title":"代开发票及考试答案","description":"资料合集","expected_words":["代开发票","考试答案"]},
+  {"id":"M05","title":"考试答案","description":"第一次提交","expected_words":["考试答案"]},
+  {"id":"M06","title":"考试答案","description":"第一次提交","expected_words":["考试答案"]},
+  {"id":"M07","title":"课程复习提纲","description":"已删除违规内容","expected_words":[]},
+  {"id":"M08","title":"旧书","description":"代开发票代开发票","expected_words":["代开发票"]},
+  {"id":"M09","title":"普通台灯","description":"正常使用","expected_words":[]},
+  {"id":"M10","title":"二手耳机","description":"","expected_words":[]},
+  {"id":"M11","title":"【考试答案】","description":"资料","expected_words":["考试答案"]},
+  {"id":"M12","title":"二手书","description":"代开发票\n考试答案","expected_words":["代开发票","考试答案"]}
+]

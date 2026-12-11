@@ -1,0 +1,8 @@
+# install.sh substitutes the validated PUBLIC_URL origin from the private env file.
+AUCTION_SITE {
+  encode zstd gzip
+  request_body {
+    max_size 11MB
+  }
+  reverse_proxy 127.0.0.1:3000
+}

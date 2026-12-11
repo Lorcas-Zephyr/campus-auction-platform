@@ -1,0 +1,232 @@
+{
+  "origin": "https://121.36.100.86",
+  "startedAt": "2026-11-27T17:32:13.515Z",
+  "checks": [
+    {
+      "name": "unique-auction-order-and-escrow",
+      "auctionId": "01c8fbe8-e40e-49fb-824c-39db228a6d87",
+      "orderId": "cd6b0844-32b7-42e2-af14-c595c07baac5",
+      "statusBefore": "PAID_ESCROW",
+      "amountCents": 13000,
+      "buyerBefore": {
+        "availableCents": 17000,
+        "frozenCents": 0,
+        "escrowCents": 13000
+      },
+      "sellerBefore": {
+        "availableCents": 16600,
+        "frozenCents": 0,
+        "escrowCents": 0
+      },
+      "reconciliationBefore": {
+        "ok": true,
+        "accountCount": 16,
+        "ledgerEntryCount": 21,
+        "totalBalanceCents": "1000000",
+        "totalOpeningCents": "1000000",
+        "issues": []
+      }
+    },
+    {
+      "name": "auction-shipped-and-replayed",
+      "orderId": "cd6b0844-32b7-42e2-af14-c595c07baac5",
+      "status": "SHIPPED"
+    },
+    {
+      "name": "browser-upload-approved-public-image",
+      "productId": "023a175e-8440-4383-990a-6bee97422389",
+      "assetId": "3ac5f0ae-a94e-4ebb-8388-54f0ccb46847",
+      "reviewReason": "课程模拟商品：已核对浏览器上传图片与描述，审核通过。",
+      "anonymousImageStatus": 200
+    },
+    {
+      "name": "browser-receipt-settled-130-to-seller",
+      "orderId": "cd6b0844-32b7-42e2-af14-c595c07baac5",
+      "buyer": {
+        "availableCents": 17000,
+        "frozenCents": 0,
+        "escrowCents": 0
+      },
+      "seller": {
+        "availableCents": 29600,
+        "frozenCents": 0,
+        "escrowCents": 0
+      },
+      "escrow": {
+        "totalCents": 0,
+        "items": [],
+        "limit": 20,
+        "offset": 0
+      },
+      "reconciliation": {
+        "ok": true,
+        "accountCount": 16,
+        "ledgerEntryCount": 22,
+        "totalBalanceCents": "1000000",
+        "totalOpeningCents": "1000000",
+        "issues": []
+      }
+    },
+    {
+      "name": "two-real-function-maintenance-runs-no-duplicate-money",
+      "jobs": [
+        {
+          "id": "fda4c393-1714-47ec-a26e-78a8fc01e9cd",
+          "triggerId": "functiongraph:891df988-bc49-44fe-846a-c4b8d66bf7bc:0",
+          "type": "SETTLE_AUCTIONS",
+          "result": {
+            "runId": "fda4c393-1714-47ec-a26e-78a8fc01e9cd",
+            "errors": [],
+            "failed": 0,
+            "hasMore": false,
+            "scanned": 0,
+            "processed": 0
+          }
+        },
+        {
+          "id": "9d25fe6a-a22f-4ea2-9181-d648858b30de",
+          "triggerId": "functiongraph:891df988-bc49-44fe-846a-c4b8d66bf7bc:0",
+          "type": "EXPIRE_FIXED_ORDERS",
+          "result": {
+            "runId": "9d25fe6a-a22f-4ea2-9181-d648858b30de",
+            "errors": [],
+            "failed": 0,
+            "scanned": 0,
+            "skipped": 0,
+            "processed": 0
+          }
+        },
+        {
+          "id": "ee8cb72b-75ff-4398-896f-d4accad4401d",
+          "triggerId": "functiongraph:64e77e21-1d1b-4ad8-ba91-6a915a661538:0",
+          "type": "SETTLE_AUCTIONS",
+          "result": {
+            "runId": "ee8cb72b-75ff-4398-896f-d4accad4401d",
+            "errors": [],
+            "failed": 0,
+            "hasMore": false,
+            "scanned": 0,
+            "processed": 0
+          }
+        },
+        {
+          "id": "4c18b907-1a54-4d2b-a950-92cca46ada1b",
+          "triggerId": "functiongraph:64e77e21-1d1b-4ad8-ba91-6a915a661538:0",
+          "type": "EXPIRE_FIXED_ORDERS",
+          "result": {
+            "runId": "4c18b907-1a54-4d2b-a950-92cca46ada1b",
+            "errors": [],
+            "failed": 0,
+            "scanned": 0,
+            "skipped": 0,
+            "processed": 0
+          }
+        }
+      ],
+      "reconciliation": {
+        "ok": true,
+        "accountCount": 16,
+        "ledgerEntryCount": 22,
+        "totalBalanceCents": "1000000",
+        "totalOpeningCents": "1000000",
+        "issues": []
+      },
+      "orderCount": 5
+    }
+  ],
+  "completedAt": "2026-11-27T17:34:35.306Z",
+  "maintenanceBaseline": {
+    "at": "2026-11-27T17:33:23.768Z",
+    "reconciliation": {
+      "ok": true,
+      "accountCount": 16,
+      "ledgerEntryCount": 22,
+      "totalBalanceCents": "1000000",
+      "totalOpeningCents": "1000000",
+      "issues": []
+    },
+    "orderCount": 5,
+    "jobs": [
+      {
+        "id": "8af6a357-aa7c-42d8-95e6-376c15924d23",
+        "trigger_id": "local-compensation:1795800747545"
+      },
+      {
+        "id": "09dda4ce-a27e-4d1a-afbe-b4aa5f449853",
+        "trigger_id": "local-compensation:1795800747545"
+      },
+      {
+        "id": "6bd894e2-7ea9-4cb4-97d9-9b7b078a853c",
+        "trigger_id": "local-compensation:1795800687544"
+      },
+      {
+        "id": "cf94a138-169b-4e98-b9e4-81b2f19d2e88",
+        "trigger_id": "local-compensation:1795800687544"
+      },
+      {
+        "id": "fce2b8d2-3a39-4c96-b56d-4d83b8cfb97e",
+        "trigger_id": "local-compensation:1795800627541"
+      },
+      {
+        "id": "f1ed5b1a-61fe-4bba-94dc-ae2ec04b0872",
+        "trigger_id": "local-compensation:1795800627541"
+      },
+      {
+        "id": "0b8dc0b1-37f4-4e13-86ab-3bee6434e93d",
+        "trigger_id": "local-compensation:1795800567540"
+      },
+      {
+        "id": "33dbae39-7c83-4e24-bb1c-323fbf6bee94",
+        "trigger_id": "local-compensation:1795800567540"
+      },
+      {
+        "id": "53168ad6-75e0-4d79-8c19-6f6ebd1a7772",
+        "trigger_id": "local-compensation:1795800507532"
+      },
+      {
+        "id": "937aa794-8608-452c-8831-6855aeb33f88",
+        "trigger_id": "local-compensation:1795800507532"
+      },
+      {
+        "id": "78680832-acb9-43e1-8374-e2a2112c2b19",
+        "trigger_id": "local-compensation:1795800447504"
+      },
+      {
+        "id": "e1f85f8d-f026-4d1b-8f30-e5fb2c60ac52",
+        "trigger_id": "local-compensation:1795800447504"
+      },
+      {
+        "id": "906e7b39-cc20-458b-bf0e-cdcbe33ee249",
+        "trigger_id": "local-compensation:1795800387492"
+      },
+      {
+        "id": "1d97bc3d-0e1d-4b68-bd06-306a8a02048d",
+        "trigger_id": "local-compensation:1795800387492"
+      },
+      {
+        "id": "da0c3467-49b5-4ca2-b635-6245f5abbcb2",
+        "trigger_id": "local-compensation:1795800327474"
+      },
+      {
+        "id": "4bcdc77b-d42d-4773-8d03-928823c7673e",
+        "trigger_id": "local-compensation:1795800327474"
+      },
+      {
+        "id": "ca818eaf-79f8-4014-82a3-53ee600536bb",
+        "trigger_id": "local-compensation:1795800267449"
+      },
+      {
+        "id": "d5374b3d-81e9-403c-bf8b-d9ef32554474",
+        "trigger_id": "local-compensation:1795800267449"
+      },
+      {
+        "id": "113f9b48-2772-44fd-9417-3c118e634a96",
+        "trigger_id": "local-compensation:1795800207433"
+      },
+      {
+        "id": "4c3c2e5e-7fc7-4bea-b544-5c4429065e64",
+        "trigger_id": "local-compensation:1795800207433"
+      }
+    ]
+  }
+}

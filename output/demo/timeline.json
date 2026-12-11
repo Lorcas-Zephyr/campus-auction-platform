@@ -1,0 +1,114 @@
+[
+  {
+    "startSeconds": 0,
+    "durationSeconds": 6,
+    "title": "校园二手拍卖交易平台",
+    "caption": "A/B/C整合 · 华为云真实部署验收",
+    "source": null
+  },
+  {
+    "startSeconds": 6,
+    "durationSeconds": 7,
+    "title": "01  可信HTTPS与访客浏览",
+    "caption": "https://121.36.100.86 · 页面图片来自私有OBS的临时签名",
+    "source": "08-cloud-visitor-obs-image.jpg"
+  },
+  {
+    "startSeconds": 13,
+    "durationSeconds": 7,
+    "title": "02  浏览器直接上传商品图片",
+    "caption": "卖家上传PNG → 后端校验二进制内容 → 条件复制到固定对象",
+    "source": "05-cloud-browser-upload.jpg"
+  },
+  {
+    "startSeconds": 20,
+    "durationSeconds": 6,
+    "title": "03  商品进入逐版审核",
+    "caption": "草稿提交后变为待审核，未通过审核不能公开交易",
+    "source": "06-cloud-product-review-pending.jpg"
+  },
+  {
+    "startSeconds": 26,
+    "durationSeconds": 7,
+    "title": "04  管理员审核与版本历史",
+    "caption": "审核通过保留版本1和审核理由；访客已实测成功加载图片",
+    "source": "07-cloud-product-approved.jpg"
+  },
+  {
+    "startSeconds": 33,
+    "durationSeconds": 9,
+    "title": "05  真实FunctionGraph判价",
+    "caption": "105元拒绝，110元接受；120/130元超价与顺延均有云端记录",
+    "source": "17-cloud-bid-rules.jpg"
+  },
+  {
+    "startSeconds": 42,
+    "durationSeconds": 8,
+    "title": "06  出价冻结与重复保护",
+    "caption": "buyer2最终报价130元：可用170元、冻结130元；同键重放不重复扣款",
+    "source": "02-cloud-buyer-frozen.jpg"
+  },
+  {
+    "startSeconds": 50,
+    "durationSeconds": 7,
+    "title": "07  截止后真实云函数拒绝",
+    "caption": "来源FUNCTIONGRAPH，返回AUCTION_ENDED；生产环境模拟时钟关闭",
+    "source": "15-cloud-functiongraph-audit.jpg"
+  },
+  {
+    "startSeconds": 57,
+    "durationSeconds": 8,
+    "title": "08  到期结算为唯一竞拍订单",
+    "caption": "130元从冻结转入托管：冻结0元，平台托管130元",
+    "source": "09-cloud-winner-escrow.jpg"
+  },
+  {
+    "startSeconds": 65,
+    "durationSeconds": 6,
+    "title": "09  卖家发货",
+    "caption": "竞拍订单金额130元，状态已发货，买家可确认收货或提交维权",
+    "source": "10-cloud-auction-shipped.jpg"
+  },
+  {
+    "startSeconds": 71,
+    "durationSeconds": 7,
+    "title": "10  浏览器确认收货",
+    "caption": "订单已完成：托管清零，卖家增加130元；可继续评价",
+    "source": "11-cloud-auction-completed.jpg"
+  },
+  {
+    "startSeconds": 78,
+    "durationSeconds": 8,
+    "title": "11  三类维权裁决",
+    "caption": "已实测全退10元、部分退4元/卖家6元、全付卖家10元",
+    "source": "14-cloud-disputes-resolved.jpg"
+  },
+  {
+    "startSeconds": 86,
+    "durationSeconds": 8,
+    "title": "12  云维护函数执行成功",
+    "caption": "同一handler连续执行两次，failed=0；订单数量和资金流水保持一致",
+    "source": "12-cloud-maintenance-success.jpg"
+  },
+  {
+    "startSeconds": 94,
+    "durationSeconds": 8,
+    "title": "13  每日维护定时器已启用",
+    "caption": "Asia/Shanghai 每日02:00；截图时尚未观察首次自然定时触发",
+    "source": "16-cloud-daily-cron.jpg"
+  },
+  {
+    "startSeconds": 102,
+    "durationSeconds": 9,
+    "title": "14  最终账本对账",
+    "caption": "16个账户、22条流水；总额1,000,000分守恒，issues=[]",
+    "source": "13-cloud-ledger-reconciled.jpg"
+  },
+  {
+    "startSeconds": 111,
+    "durationSeconds": 7,
+    "title": "部署、云服务与交易闭环已完成",
+    "caption": "65项后端测试 + 10项Python函数测试通过",
+    "source": null
+  }
+]

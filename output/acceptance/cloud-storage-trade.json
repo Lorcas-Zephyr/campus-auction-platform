@@ -1,0 +1,15 @@
+{
+  "origin": "https://121.36.100.86",
+  "startedAt": "2026-11-27T17:04:46.902Z",
+  "checks": [
+    {
+      "name": "production-cloud-config",
+      "judge": "FUNCTIONGRAPH",
+      "storage": "OBS",
+      "demoClockEnabled": false
+    }
+  ],
+  "error": {
+    "message": "POST /api/assets/eee6f053-35c4-4f68-b31b-e8e63d4fbeb6/confirm: OBS_FAILURE\n\n502 !== 200\n"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "environment": "public-huawei",
+  "base": "https://121.36.100.86",
+  "purpose": "视频质检后的补充只读确认，不计入原20项",
+  "product": "公网OBS图片演示 1211",
+  "marketImage": {
+    "complete": true,
+    "naturalWidth": 960
+  },
+  "detailImage": {
+    "complete": true,
+    "naturalWidth": 960
+  },
+  "httpFailures": [],
+  "result": "PASS"
+}

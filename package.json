@@ -1,0 +1,47 @@
+{
+  "name": "campus-auction-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --import tsx --watch backend/src/server.ts",
+    "start": "node --env-file-if-exists=.env dist/src/server.js",
+    "build": "tsc -p backend/tsconfig.json",
+    "typecheck": "tsc -p backend/tsconfig.json --noEmit",
+    "db:migrate": "node --env-file-if-exists=.env --import tsx backend/scripts/migrate.ts",
+    "db:local": "node --env-file-if-exists=.env --import tsx backend/scripts/local-db.ts",
+    "db:seed": "node --env-file-if-exists=.env --import tsx backend/scripts/seed.ts",
+    "reconcile": "node --env-file-if-exists=.env --import tsx backend/scripts/reconcile.ts",
+    "api:export": "node --import tsx backend/scripts/export-openapi.ts",
+    "demo": "node --env-file-if-exists=.env --import tsx backend/scripts/demo.ts",
+    "preview": "node --env-file-if-exists=.env --import tsx backend/scripts/preview.ts",
+    "cloud:build": "python3 cloud/build.py",
+    "cloud:test": "python3 -m unittest discover -s cloud -p 'test_*.py'",
+    "release": "python3 deploy/package.py",
+    "test": "node --import tsx backend/scripts/test.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.0.0",
+    "@fastify/static": "^11.0.0",
+    "@huaweicloud/huaweicloud-sdk-core": "^3.1.224",
+    "@huaweicloud/huaweicloud-sdk-functiongraph": "^3.1.224",
+    "esdk-obs-nodejs": "^3.26.10",
+    "fastify": "^5.0.0",
+    "pg": "^8.13.0",
+    "uuid": "^14.0.3",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.11.0",
+    "embedded-postgres": "17.7.0-beta.16",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "overrides": {
+    "fast-xml-parser": "^5.11.3"
+  }
+}

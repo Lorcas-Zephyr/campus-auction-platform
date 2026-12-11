@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+coverage/
+.local/
+.~*
+*.log
+__pycache__/
+output/releases/
+output/runtime/
+output/acceptance/*private*
+output/demo/frames/
+output/delivery/
+# Regenerable browser captures, document renders, and verification scratch files.
+output/playwright/
+output/verification-20261211/
+output/design-rewrite-20261211/
+output/demo/20261211/
+output/demo/verified-frame.jpg
+output/demo/video-contact-sheet.jpg

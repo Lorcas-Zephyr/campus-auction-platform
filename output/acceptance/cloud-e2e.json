@@ -1,0 +1,108 @@
+{
+  "origin": "https://121.36.100.86",
+  "startedAt": "2026-11-27T17:17:52.474Z",
+  "checks": [
+    {
+      "name": "production-cloud-config",
+      "judge": "FUNCTIONGRAPH",
+      "storage": "OBS",
+      "demoClockEnabled": false
+    },
+    {
+      "name": "cloud-rejected-105",
+      "decisionId": "a06e7c2a-c65a-41ea-959a-f3d23ed4e926"
+    },
+    {
+      "name": "cloud-accepted-110-and-replayed",
+      "bidId": "b851c912-2673-4775-b30c-e018a7760cf4",
+      "decisionId": "9d3b0a4d-4417-4b69-99bc-8e8e214f171b",
+      "endsAt": "2026-11-27T17:22:54.199000+00:00"
+    },
+    {
+      "name": "outbid-release-and-own-increment",
+      "buyer1Frozen": 0,
+      "buyer2Frozen": 13000,
+      "endsAt": "2026-11-27T17:22:54.412000+00:00"
+    },
+    {
+      "name": "private-obs-upload-confirm-download",
+      "assetId": "f4df85cf-88c4-480c-b001-3ac1deb10e3e",
+      "unauthorizedStatus": 403
+    },
+    {
+      "name": "obs-cors",
+      "origin": "https://121.36.100.86",
+      "status": 200
+    },
+    {
+      "name": "public-product-obs-image",
+      "productId": "5bce9360-f256-4aae-aef3-943d40d59283",
+      "assetId": "2d4913d3-ada2-4400-8e14-1e8d90dc8058"
+    },
+    {
+      "name": "fixed-escrow-pay-ship-receive-rate",
+      "orderId": "a1f5b6d6-b4a7-4c56-8a95-fd8c8c827b23"
+    },
+    {
+      "name": "dispute-REFUND_BUYER",
+      "orderId": "43b1cf81-68f0-4b6b-a7c5-6209a38a392e",
+      "id": "291a0f0b-462d-45f7-875d-b59639e65bc8",
+      "refundCents": 1000,
+      "sellerCents": 0
+    },
+    {
+      "name": "dispute-PARTIAL_REFUND",
+      "orderId": "086e752f-ca5e-43ca-a602-be7fa8d417a4",
+      "id": "c21989db-6842-46da-86ef-308d494b8e4a",
+      "refundCents": 400,
+      "sellerCents": 600
+    },
+    {
+      "name": "dispute-PAY_SELLER",
+      "orderId": "2e79c0b9-3921-403a-bcbd-7c96aa112963",
+      "id": "a90fdfee-bd0d-42fb-acbc-350b687aca07",
+      "refundCents": 0,
+      "sellerCents": 1000
+    },
+    {
+      "name": "simulated-withdrawal-50",
+      "id": "9ba1e326-cb5f-4069-855f-326960a1d27c",
+      "grossCents": 5000,
+      "feeCents": 100,
+      "netCents": 4900,
+      "status": "COMPLETED",
+      "simulation": true
+    },
+    {
+      "name": "obs-expired-signature-denied",
+      "status": 403,
+      "expiresAt": "2026-11-27T17:18:55.258Z"
+    },
+    {
+      "name": "maintenance-denies-public-request",
+      "status": 401
+    },
+    {
+      "name": "cloud-deadline-rejected",
+      "auctionId": "4a093d96-1b8c-4dd8-8546-86cc41325557",
+      "decisionId": "f0513c81-09d9-402e-ba20-86c8a2fbfe06",
+      "code": "AUCTION_ENDED"
+    },
+    {
+      "name": "ledger-reconciled",
+      "ok": true,
+      "accountCount": 15,
+      "ledgerEntryCount": 20,
+      "totalBalanceCents": "1000000",
+      "totalOpeningCents": "1000000",
+      "issues": []
+    }
+  ],
+  "auctionId": "01c8fbe8-e40e-49fb-824c-39db228a6d87",
+  "auctionProductId": "5cf184cb-a85b-4937-bbc0-c584621fb957",
+  "auctionEndsAt": "2026-11-27T17:22:54.412000+00:00",
+  "privateAssetId": "f4df85cf-88c4-480c-b001-3ac1deb10e3e",
+  "obsExpiresAt": "2026-11-27T17:18:55.258Z",
+  "expiredProductId": "e63e4f9a-3cbc-4eb3-81f5-156bec53b0a6",
+  "completedAt": "2026-11-27T17:20:34.982Z"
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-11",
+  "purpose": "新增公网录屏拍卖的履约收尾，单独记录，不计入原20项",
+  "results": [
+    {
+      "name": "新增录屏拍卖自然截止生成唯一110元订单",
+      "status": "PASS",
+      "at": "2026-12-10T17:10:10.321Z",
+      "detail": {
+        "status": "PAID_ESCROW",
+        "amount": "11000"
+      }
+    },
+    {
+      "name": "新增录屏订单发货收货完成",
+      "status": "PASS",
+      "at": "2026-12-10T17:10:10.524Z",
+      "detail": {
+        "orderId": "f0d90253-9d87-4a5c-bee7-a1c056c535a2",
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "name": "收尾后重复维护无新流水且最终对账通过",
+      "status": "PASS",
+      "at": "2026-12-10T17:10:10.606Z",
+      "detail": {
+        "ok": true,
+        "accountCount": 33,
+        "ledgerEntryCount": 40,
+        "totalBalanceCents": "1090050",
+        "totalOpeningCents": "1090050",
+        "issues": []
+      }
+    }
+  ],
+  "productId": "cb7f3963-9525-4a25-be66-1da5118d2d29",
+  "auctionId": "962836ab-cc47-4469-b812-37e4a08a6988",
+  "maintenance": {
+    "fixed_orders": {
+      "runId": "e6bbda07-0a44-49f5-8229-a7d51e9ef9c6",
+      "scanned": 0,
+      "processed": 0,
+      "skipped": 0,
+      "failed": 0,
+      "errors": [],
+      "hasMore": false
+    },
+    "auctions": {
+      "runId": "a5a9351f-0e08-4c0e-8e76-b4d09d938408",
+      "scanned": 0,
+      "processed": 0,
+      "failed": 0,
+      "errors": [],
+      "hasMore": false
+    }
+  },
+  "orderId": "f0d90253-9d87-4a5c-bee7-a1c056c535a2",
+  "finalReconciliation": {
+    "ok": true,
+    "accountCount": 33,
+    "ledgerEntryCount": 40,
+    "totalBalanceCents": "1090050",
+    "totalOpeningCents": "1090050",
+    "issues": []
+  },
+  "completed": true
+}

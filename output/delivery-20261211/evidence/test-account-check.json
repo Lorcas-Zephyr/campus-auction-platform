@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "purpose": "交付前逐一核对已有账号登录及退出；不保存会话令牌",
+  "results": [
+    {
+      "login": "buyer1",
+      "role": "BUYER",
+      "result": "PASS",
+      "loginStatus": 200,
+      "logoutStatus": 200
+    },
+    {
+      "login": "buyer2",
+      "role": "BUYER",
+      "result": "PASS",
+      "loginStatus": 200,
+      "logoutStatus": 200
+    },
+    {
+      "login": "seller1",
+      "role": "SELLER",
+      "result": "PASS",
+      "loginStatus": 200,
+      "logoutStatus": 200
+    },
+    {
+      "login": "seller2",
+      "role": "SELLER",
+      "result": "PASS",
+      "loginStatus": 200,
+      "logoutStatus": 200
+    },
+    {
+      "login": "admin",
+      "role": "ADMIN",
+      "result": "PASS",
+      "loginStatus": 200,
+      "logoutStatus": 200
+    }
+  ]
+}

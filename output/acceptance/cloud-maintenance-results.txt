@@ -1,0 +1,95 @@
+
+- generic: 
+- generic: 执行成功
+- generic: 函数返回
+- generic: "{ \"triggerId\": \"functiongraph:64e77e21-1d1b-4ad8-ba91-6a915a661538\", \"batches\": [ { \"fixed_orders\": { \"runId\": \"4c18b907-1a54-4d2b-a950-92cca46ada1b\", \"scanned\": 0, \"processed\": 0, \"skipped\": 0, \"failed\": 0, \"errors\": [], \"hasMore\": false }, \"auctions\": { \"runId\": \"ee8cb72b-75ff-4398-896f-d4accad4401d\", \"scanned\": 0, \"processed\": 0, \"failed\": 0, \"errors\": [], \"hasMore\": false } } ] }"
+- generic: 日志
+- generic: "2026-11-27T17:33:31.299Z Start invoke request '6cf20835-e83f-4e29-8b8f-a218b8499172', version: latest"
+- generic: "2026-11-27T17:33:31.400Z Finish invoke request '6cf20835-e83f-4e29-8b8f-a218b8499172', duration: 100.855ms, billing duration: 101ms, memory used: 36.148MB, billing memory: 128MB, cpu used: 0.240U, storage used: 0.039MB"
+- generic: 执行摘要
+- table:
+  - rowgroup:
+    - row "请求ID： 6cf20835-e83f-4e29-8b8f-a218b8499172":
+      - cell: 
+      - cell "请求ID：":
+        - generic: 请求ID：
+      - cell "6cf20835-e83f-4e29-8b8f-a218b8499172":
+        - generic: 6cf20835-e83f-4e29-8b8f-a218b8499172
+      - cell
+    - row "配置内存： 128 MB":
+      - cell: 
+      - cell "配置内存：":
+        - generic: 配置内存：
+      - cell "128 MB":
+        - generic: 128 MB
+      - cell
+    - row "执行时长： 197.543 ms":
+      - cell: 
+      - cell "执行时长：":
+        - generic: 执行时长：
+      - cell "197.543 ms":
+        - generic: 197.543 ms
+      - cell
+    - row "实际使用内存： 36.148 MB":
+      - cell: 
+      - cell "实际使用内存：":
+        - generic: 实际使用内存：
+      - cell "36.148 MB":
+        - generic: 36.148 MB
+      - cell
+    - row "收费时长： 198 ms":
+      - cell: 
+      - cell "收费时长：":
+        - generic: 收费时长：
+      - cell "198 ms":
+        - generic: 198 ms
+      - cell
+
+
+
+- generic: 
+- generic: 执行成功
+- generic: 函数返回
+- generic: "{ \"triggerId\": \"functiongraph:891df988-bc49-44fe-846a-c4b8d66bf7bc\", \"batches\": [ { \"fixed_orders\": { \"runId\": \"9d25fe6a-a22f-4ea2-9181-d648858b30de\", \"scanned\": 0, \"processed\": 0, \"skipped\": 0, \"failed\": 0, \"errors\": [], \"hasMore\": false }, \"auctions\": { \"runId\": \"fda4c393-1714-47ec-a26e-78a8fc01e9cd\", \"scanned\": 0, \"processed\": 0, \"failed\": 0, \"errors\": [], \"hasMore\": false } } ] }"
+- generic: 日志
+- generic: "2026-11-27T17:33:39.380Z Start invoke request '16290698-804a-4514-b098-6f6461d146ec', version: latest"
+- generic: "2026-11-27T17:33:39.415Z Finish invoke request '16290698-804a-4514-b098-6f6461d146ec', duration: 35.246ms, billing duration: 36ms, memory used: 39.391MB, billing memory: 128MB, cpu used: 0.300U, storage used: 0.039MB"
+- generic: 执行摘要
+- table:
+  - rowgroup:
+    - row "请求ID： 16290698-804a-4514-b098-6f6461d146ec":
+      - cell: 
+      - cell "请求ID：":
+        - generic: 请求ID：
+      - cell "16290698-804a-4514-b098-6f6461d146ec":
+        - generic: 16290698-804a-4514-b098-6f6461d146ec
+      - cell
+    - row "配置内存： 128 MB":
+      - cell: 
+      - cell "配置内存：":
+        - generic: 配置内存：
+      - cell "128 MB":
+        - generic: 128 MB
+      - cell
+    - row "执行时长： 35.246 ms":
+      - cell: 
+      - cell "执行时长：":
+        - generic: 执行时长：
+      - cell "35.246 ms":
+        - generic: 35.246 ms
+      - cell
+    - row "实际使用内存： 39.391 MB":
+      - cell: 
+      - cell "实际使用内存：":
+        - generic: 实际使用内存：
+      - cell "39.391 MB":
+        - generic: 39.391 MB
+      - cell
+    - row "收费时长： 36 ms":
+      - cell: 
+      - cell "收费时长：":
+        - generic: 收费时长：
+      - cell "36 ms":
+        - generic: 36 ms
+      - cell
+

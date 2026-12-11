@@ -1,0 +1,17 @@
+[Unit]
+Description=Campus Auction Platform
+After=network.target postgresql.service
+Requires=postgresql.service
+[Service]
+Type=simple
+User=campus
+Group=campus
+WorkingDirectory=/opt/campus-auction
+EnvironmentFile=/etc/campus-auction.env
+ExecStart=/usr/bin/node dist/src/server.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,67 @@
+[
+  {
+    "title": "校园二手拍卖交易平台 · 功能演示",
+    "startSeconds": 0,
+    "durationSeconds": 6.08
+  },
+  {
+    "title": "集市浏览与钱包充值",
+    "startSeconds": 6.08,
+    "durationSeconds": 26.259
+  },
+  {
+    "title": "校园认证与商品发布",
+    "startSeconds": 32.339,
+    "durationSeconds": 31.6
+  },
+  {
+    "title": "一口价交易与提现",
+    "startSeconds": 63.939,
+    "durationSeconds": 24.124
+  },
+  {
+    "title": "订单待确认",
+    "startSeconds": 88.063,
+    "durationSeconds": 11.064
+  },
+  {
+    "title": "超时退款与金额返还",
+    "startSeconds": 99.12700000000001,
+    "durationSeconds": 8.976
+  },
+  {
+    "title": "竞拍出价与资金解冻",
+    "startSeconds": 108.10300000000001,
+    "durationSeconds": 17.701
+  },
+  {
+    "title": "竞拍结算与履约",
+    "startSeconds": 125.804,
+    "durationSeconds": 13.296
+  },
+  {
+    "title": "售后协商与分账",
+    "startSeconds": 139.1,
+    "durationSeconds": 18.881
+  },
+  {
+    "title": "全额退款与支付卖家",
+    "startSeconds": 157.981,
+    "durationSeconds": 17.592
+  },
+  {
+    "title": "禁售词管理与记录导出",
+    "startSeconds": 175.57299999999998,
+    "durationSeconds": 21.452
+  },
+  {
+    "title": "商品驳回与修改重提",
+    "startSeconds": 197.02499999999998,
+    "durationSeconds": 24.0
+  },
+  {
+    "title": "取消退款与信用限制",
+    "startSeconds": 221.02499999999998,
+    "durationSeconds": 27.893
+  }
+]

@@ -1,0 +1,326 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 1600,
+      "height": 1000,
+      "coded_width": 1600,
+      "coded_height": 1000,
+      "has_b_frames": 2,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "8:5",
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "236680/9473",
+      "time_base": "1/12800",
+      "start_pts": 269,
+      "start_time": "0.021016",
+      "duration_ts": 3031360,
+      "duration": "236.825000",
+      "bit_rate": "237659",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "5917",
+      "extradata_size": 47,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]",
+        "encoder": "Lavc62.11.100 libx264"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "sample_fmt": "fltp",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 0,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 11373552,
+      "duration": "236.949000",
+      "bit_rate": "83619",
+      "nb_frames": "11108",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "SoundHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    },
+    {
+      "index": 2,
+      "codec_name": "bin_data",
+      "codec_long_name": "binary data",
+      "codec_type": "data",
+      "codec_tag_string": "text",
+      "codec_tag": "0x74786574",
+      "id": "0x3",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/1000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 236825,
+      "duration": "236.825000",
+      "bit_rate": "17",
+      "nb_frames": "13",
+      "extradata_size": 63,
+      "disposition": {
+        "default": 0,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "eng",
+        "handler_name": "SubtitleHandler"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/1000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 6080,
+      "end_time": "6.080000",
+      "tags": {
+        "title": "校园二手拍卖交易平台 · 功能演示"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/1000",
+      "start": 6080,
+      "start_time": "6.080000",
+      "end": 32339,
+      "end_time": "32.339000",
+      "tags": {
+        "title": "集市浏览与钱包充值"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/1000",
+      "start": 32339,
+      "start_time": "32.339000",
+      "end": 63939,
+      "end_time": "63.939000",
+      "tags": {
+        "title": "校园认证与商品发布"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/1000",
+      "start": 63939,
+      "start_time": "63.939000",
+      "end": 88063,
+      "end_time": "88.063000",
+      "tags": {
+        "title": "一口价交易与提现"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/1000",
+      "start": 88063,
+      "start_time": "88.063000",
+      "end": 99127,
+      "end_time": "99.127000",
+      "tags": {
+        "title": "订单待确认"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/1000",
+      "start": 99127,
+      "start_time": "99.127000",
+      "end": 108103,
+      "end_time": "108.103000",
+      "tags": {
+        "title": "超时退款与金额返还"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/1000",
+      "start": 108103,
+      "start_time": "108.103000",
+      "end": 125804,
+      "end_time": "125.804000",
+      "tags": {
+        "title": "竞拍出价与资金解冻"
+      }
+    },
+    {
+      "id": 7,
+      "time_base": "1/1000",
+      "start": 125804,
+      "start_time": "125.804000",
+      "end": 139100,
+      "end_time": "139.100000",
+      "tags": {
+        "title": "竞拍结算与履约"
+      }
+    },
+    {
+      "id": 8,
+      "time_base": "1/1000",
+      "start": 139100,
+      "start_time": "139.100000",
+      "end": 157981,
+      "end_time": "157.981000",
+      "tags": {
+        "title": "售后协商与分账"
+      }
+    },
+    {
+      "id": 9,
+      "time_base": "1/1000",
+      "start": 157981,
+      "start_time": "157.981000",
+      "end": 175573,
+      "end_time": "175.573000",
+      "tags": {
+        "title": "全额退款与支付卖家"
+      }
+    },
+    {
+      "id": 10,
+      "time_base": "1/1000",
+      "start": 175573,
+      "start_time": "175.573000",
+      "end": 197025,
+      "end_time": "197.025000",
+      "tags": {
+        "title": "禁售词管理与记录导出"
+      }
+    },
+    {
+      "id": 11,
+      "time_base": "1/1000",
+      "start": 197025,
+      "start_time": "197.025000",
+      "end": 221025,
+      "end_time": "221.025000",
+      "tags": {
+        "title": "商品驳回与修改重提"
+      }
+    },
+    {
+      "id": 12,
+      "time_base": "1/1000",
+      "start": 221025,
+      "start_time": "221.025000",
+      "end": 236825,
+      "end_time": "236.825000",
+      "tags": {
+        "title": "取消退款与信用限制"
+      }
+    }
+  ],
+  "format": {
+    "filename": "/home/lorcas/Code/软件工程/output/delivery-20261211/校园二手拍卖平台-功能演示-20261211.mp4",
+    "nb_streams": 3,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_long_name": "QuickTime / MOV",
+    "start_time": "0.000000",
+    "duration": "236.949000",
+    "size": "9695991",
+    "bit_rate": "327361",
+    "probe_score": 100,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "encoder": "Lavf62.3.100"
+    }
+  }
+}

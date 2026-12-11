@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>校园拍卖 · C 模块联调</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main>
+<header><p class="eyebrow">软件工程实验 / 校园二手拍卖交易平台</p><h1>竞拍与云服务联调</h1><p>查看出价、冻结和退款结果，核对云端判断与最终交易状态。</p></header>
+<section><h2>当前账号</h2><div class="row"><input id="token" type="password" autocomplete="off" placeholder="粘贴 demo-tokens.json 中的账号令牌" aria-label="访问令牌"><button id="connect">连接并刷新</button></div><p id="session">尚未连接</p><p id="environment"></p></section>
+<div class="columns"><section><h2>竞拍</h2><div id="auctions"></div><label>竞拍编号<select id="auction"><option>auction1</option><option>auction2</option></select></label><label>出价金额（元）<input id="amount" type="number" value="110" min="0.01" step="0.01"></label><label>本次请求编号<input id="bid-key"></label><div class="row"><button id="bid">提交出价</button><button id="new-key" class="secondary">换一个请求编号</button></div><p class="hint">保留同一编号重试，可核对是否重复冻结。</p></section>
+<section><h2>余额与订单</h2><div id="wallets"></div><div id="orders"></div><button id="ledger" class="secondary">查看账本流水</button></section></div>
+<section><h2>时间和任务</h2><p>管理员可调整模拟时间，再手动执行与云端定时任务相同的清理逻辑。</p><div class="row"><input id="clock" value="2026-11-27T11:56:00+08:00" aria-label="模拟时间"><button id="set-clock">设置时间</button><button id="maintenance">执行清理</button></div></section>
+<div class="columns"><section><h2>违禁词检查</h2><label>商品编号<input id="product" value="product-demo"></label><label>提交版本<input id="revision" value="1"></label><label>标题<input id="title" value="二手复习资料"></label><label>描述<textarea id="description">附考试答案</textarea></label><button id="submit-product">检查并提交</button><p class="hint">通过检查只表示可进入 B 的提审流程，商品仍须审核。</p></section>
+<section><h2>拦截记录</h2><label>用户筛选<input id="filter-user" placeholder="留空查询全部"></label><label>命中词筛选<input id="filter-word" placeholder="如：考试答案"></label><div class="row"><button id="records">查询</button><button id="export" class="secondary">导出 CSV</button></div><div id="record-list"></div></section></div>
+<section><h2>图片与学生证</h2><p id="obs-status"></p><div class="row"><select id="purpose" aria-label="图片用途"><option value="PRODUCT_IMAGE">商品图片</option><option value="STUDENT_CARD">学生证</option></select><input id="file" type="file" accept="image/png,image/jpeg,image/webp"><button id="upload">上传到 OBS</button></div><div id="asset-list"></div></section>
+<section><h2>操作结果</h2><p id="result-status" role="status">等待操作</p><pre id="result"></pre></section>
+<footer>成员 C · 竞拍规则、文件服务、定时任务与拦截记录</footer>
+</main></body></html>
